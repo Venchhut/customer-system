@@ -1,0 +1,146 @@
+body {
+  background: #f4f6f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background: linear-gradient(180deg, #1f4e4e, #163c3c);
+  position: fixed;
+  color: white;
+  padding-top: 20px;
+}
+
+.sidebar h4 {
+  padding-left: 20px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.sidebar a {
+  display: block;
+  color: #cfdede;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-size: 15px;
+  border-left: 4px solid transparent;
+  transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: rgba(255, 255, 255, 0.08);
+  border-left: 4px solid #00c896;
+  color: white;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 30px;
+}
+
+.topbar {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-card {
+  background: white;
+  border-radius: 12px;
+  padding: 50px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+.customer-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.customer-card table {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.customer-card table thead th {
+  background-color: #f8f9fa;
+  border-top: none;
+  font-weight: 600;
+  color: #4a5568;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+.customer-card table tbody tr {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.customer-card table tbody tr:hover {
+  background-color: #f7fafc;
+}
+
+.customer-card table tbody td {
+  vertical-align: middle;
+  padding: 12px 15px;
+}
+
+table.dataTable thead {
+  background-color: #f8f9fa;
+}
+
+table.dataTable tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+/* Override DataTables Bootstrap5 styling */
+.customer-card .table thead th {
+  background-color: #f8f9fa !important;
+  color: #4a5568 !important;
+  border: 1px solid #dee2e6 !important;
+  font-weight: 600;
+}
+
+.customer-card .table tbody td {
+  border: 1px solid #dee2e6 !important;
+  padding: 12px 15px !important;
+  color: #2d3748 !important;
+}
+
+.customer-card .table tbody tr {
+  background-color: white !important;
+}
+
+.customer-card .table tbody tr:hover {
+  background-color: #f7fafc !important;
+}
+
+/* DataTable wrapper styling */
+div.dataTables_wrapper {
+  padding: 0 !important;
+}
+
+div.dataTables_processing {
+  background: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* Pagination styling */
+.dataTables_paginate .paginate_button {
+  border: 1px solid #dee2e6 !important;
+  border-radius: 4px !important;
+  padding: 4px 8px !important;
+  margin: 2px !important;
+}
+
+.dataTables_paginate .paginate_button.current {
+  background: #0d6efd !important;
+  color: white !important;
+  border: 1px solid #0d6efd !important;
+}
